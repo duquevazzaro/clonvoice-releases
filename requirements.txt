@@ -1,0 +1,9 @@
+uvicorn
+fastapi
+sqlalchemy
+torch>=2.7.0
+torchvision>=0.22.0
+soundfile
+librosa
+python-multipart
+huggingface_hub
